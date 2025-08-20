@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <title>E-SHOP</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- début de configuration de la navbar -->
+
+    <nav>
+        <a href="" class="logo">E <span>SHOP</span></a>
+        <ul class="navigation">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#news">Nouveautés</a></li>
+            <li><a href="#products">Produits</a></li>
+            <li><a href="#reviews">Avis</a></li>
+        </ul>
+        <div class="navigation-icons">
+            <i id="search-icon" class="bx bx-search"></i>
+            <i id="cart-icon" class="bx bxs-cart"></i>
+            <i id="user-icon" class="bx bxs-user"></i>
+            <i id="burger-menu" class="bx bx-menu"></i>
+        </div>
+            <!-- search container              -->
+
+
+            <div class="search-container">
+                <input type="search" placeholder="Que rechercher vous ?">
+            </div>  
+
+                        <!-- cart container                   -->
+<div class="cart-container">
+    <div class="cart-card">                  
+        <img src="images/images (2).jpg" alt="">
+        <div class="cart-text">
+            <h3>T-shirt 12A</h3>
+            <span>30$</span>
+            <span>1x</span>
+        </div>
+        <i class="bx bxs-trash cart-trash"></i>
+    </div>
+    
+    <div class="cart-card">                  
+        <img src="images/images (4).jpg" alt="">
+        <div class="cart-text">
+            <h3>T-shirt 16A</h3>
+            <span>25$</span>
+            <span>1x</span>
+        </div>
+        <i class="bx bxs-trash cart-trash"></i>
+    </div>
+    <div class="cart-total">
+        <h2>Total: 55$</h2>
+        <a href="" class="btn">voir panier</a>
+    </div>
+</div>
+
+         <!-- user container            -->
+
+          <div class="user-container">
+            <h2>Connectez-vous</h2>
+            <input type="email" placeholder="E-mail">
+            <input type="password" placeholder="Mot de passe">
+            <input type="submit" value="connexion" class="btn-user">
+             <p>Mot de passe oublié ? <a href="">Redefinir le mot de passe </a></p>
+             <p>Pas de compte ? <a href="">S'inscrire </a></p>
+          </div>
+
+    </nav>
+    <!-- fin de configuration de la navbar -->
+     
+
+        <!-- //////////////////////////////// -->
+             <!-- Home -->
+        <!-- //////////////////////////////// -->
+
+        <section id="home" class="home">
+            <div class="home-content">
+                <span>E-commerce</span>
+                <h1>Tendance & Tranquilité</h1>
+                <a href="#" class="btn">En savoir plus</a>
+            </div>
+            <div class="home-img">
+                <img src="images/shop-removebg-preview.png" alt="">
+            </div>
+        </section>
+
+         <!-- //////////////////////////////// -->
+             <!-- News -->
+        <!-- //////////////////////////////// -->
+
+        <section id="news" class="news">
+            <div class="section-heading">
+                <h2>Nouvelle  <span>Arrivage</span></h2>
+            </div>
+            <div class="news-cont swiper">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide box">
+                        <img src="images/shop1.png" alt="">
+                        <div class="content">
+                            <a href="#" class="btn">Ajouter Panier</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <img src="images/shop2.png" alt="">
+                        <div class="content">
+                            <a href="#" class="btn">Ajouter Panier</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <img src="images/shop3.png" alt="">
+                        <div class="content">
+                            <a href="#" class="btn">Ajouter Panier</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <img src="images/shop4.png" alt="">
+                        <div class="content">
+                            <a href="#" class="btn">Ajouter Panier</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <img src="images/shop5.png" alt="">
+                        <div class="content">
+                            <a href="#" class="btn">Ajouter Panier</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <img src="images/shop6.png" alt="">
+                        <div class="content">
+                            <a href="#" class="btn">Ajouter Panier</a>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <img src="images/shop-removebg-preview.png" alt="">
+                        <div class="content">
+                            <a href="#" class="btn">Ajouter Panier</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+          <!-- //////////////////////////////// -->
+             <!--Products-->
+        <!-- //////////////////////////////// -->
+
+        <section class="product" id="products">
+            <div class="section-heading">
+                <h2>Nos <span>Porduits</span></h2>
+            </div>
+            <div class="products-container">
+
+                <div class="product-box">
+                    <img src="images/images (3).jpg" alt="">
+                    <div class="product-box-content">
+                        <h2>T-shirt</h2>
+                        <div class="stars">
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                        </div>
+                        <span>25$</span>
+                        <i class="bx bxs-cart"></i>
+                    </div>
+                </div>
+                <div class="product-box">
+                    <img src="images/shop1.png" alt="">
+                    <div class="product-box-content">
+                        <h2>T-shirt</h2>
+                        <div class="stars">
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                        </div>
+                        <span>25$</span>
+                        <i class="bx bxs-cart"></i>
+                    </div>
+                </div>
+                <div class="product-box">
+                    <img src="images/shop2.png" alt="">
+                    <div class="product-box-content">
+                        <h2>T-shirt</h2>
+                        <div class="stars">
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                        </div>
+                        <span>25$</span>
+                        <i class="bx bxs-cart"></i>
+                    </div>
+                </div>
+                <div class="product-box">
+                    <img src="images/shop3.png" alt="">
+                    <div class="product-box-content">
+                        <h2>T-shirt</h2>
+                        <div class="stars">
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                        </div>
+                        <span>25$</span>
+                        <i class="bx bxs-cart"></i>
+                    </div>
+                </div>
+                <div class="product-box">
+                    <img src="images/shop4.png" alt="">
+                    <div class="product-box-content">
+                        <h2>T-shirt</h2>
+                        <div class="stars">
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                        </div>
+                        <span>25$</span>
+                        <i class="bx bxs-cart"></i>
+                    </div>
+                </div>
+                <div class="product-box">
+                    <img src="images/shop5.png" alt="">
+                    <div class="product-box-content">
+                        <h2>T-shirt</h2>
+                        <div class="stars">
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                        </div>
+                        <span>25$</span>
+                        <i class="bx bxs-cart"></i>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        
+          <!-- //////////////////////////////// -->
+             <!-- reviews -->
+        <!-- //////////////////////////////// -->
+
+        <section class="reviews" id="reviews">
+             <div class="section-heading">
+                <h2>Avis <span>Clients</span></h2>
+            </div>
+            <div class="reviews-container">
+
+                <div class="review-box">
+                    <img src="images/images (3).jpg" alt="">
+                <div class="stars">
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <h2>Franc Loic</h2>
+             </div>
+                <div class="review-box">
+                    <img src="images/images (3).jpg" alt="">
+                <div class="stars">
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <h2>Sammuel Kendry</h2>
+             </div>
+                <div class="review-box">
+                    <img src="images/images (3).jpg" alt="">
+                <div class="stars">
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                            <i class="bx bxs-star"></i>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                <h2>Mael Jery</h2>
+             </div>
+
+            </div>
+        </section>
+
+         <!-- //////////////////////////////// -->
+             <!-- Footer -->
+        <!-- //////////////////////////////// -->
+
+        <footer class="footer">
+            <div class="footer-box">
+                <h2>ESHOP</h2>
+                <div class="social">
+                    <i class='bx bxl-facebook' ></i>         
+                    <i class='bx bxl-instagram' ></i>         
+                     <i class='bx bxl-twitter'></i>
+                    <i class='bx bxl-youtube'></i>
+                </div>
+                            </div>
+                <div class="footer-box">
+                    <h2>Informations</h2>
+                    <li><a href="#">Conditions de vente</a></li>
+                    <li><a href="#">Mention légales</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Nous conctacter</a></li>
+                </div>
+
+                <div class="footer-box">
+                    <h2>Nos locaux</h2>
+                    <li><a href="#">France</a></li>
+                    <li><a href="#">Algérie</a></li>
+                    <li><a href="#">Espagne</a></li>
+                    <li><a href="#">Italie</a></li>
+                </div>
+                <div class="footer-box">
+                    <h2>Paiements</h2>
+                    <div class="paiement">
+                        <img src="images/orange.png" alt="">
+                        <img src="images/mtn.png" alt="">
+                        <img src="images/paypal.webp" alt="">
+                        <img src="images/orange.png" alt="">
+                    </div>
+                    
+                </div>
+
+        </footer>
+
+        <div class="copy">
+            <p>&copy; LoicDev- tous droit reservés</p>
+        </div>
+
+ <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
